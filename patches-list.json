@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0",
+  "patches": [
+    {
+      "name": "Block popup ads",
+      "description": "Blocks fullscreen promotions (Pendragon messages). May or may not match on 9.2.2.2593.",
+      "default": true,
+      "compatiblePackages": [
+        {
+          "packageName": "com.spotify.music",
+          "name": "Spotify",
+          "targets": [
+            {
+              "version": "9.2.2.2593",
+              "versionCodes": {
+                "ARM64_V8A": 148653799
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hide ad views",
+      "description": "Attempts to hide ad views. Fingerprint compatibility with 9.2.2.2593 is untested.",
+      "default": true,
+      "compatiblePackages": [
+        {
+          "packageName": "com.spotify.music",
+          "targets": [{"version": "9.2.2.2593"}]
+        }
+      ]
+    },
+    {
+      "name": "Hide context menu upsells",
+      "description": "Attempts to hide context menu upsells. Previously failed on nearby versions.",
+      "default": false,
+      "compatiblePackages": [
+        {
+          "packageName": "com.spotify.music",
+          "targets": [{"version": "9.2.2.2593"}]
+        }
+      ]
+    },
+    {
+      "name": "Disable ad breaks",
+      "description": "Attempts to disable ad breaks.",
+      "default": true,
+      "compatiblePackages": [
+        {
+          "packageName": "com.spotify.music",
+          "targets": [{"version": "9.2.2.2593"}]
+        }
+      ]
+    }
+  ]
+}
